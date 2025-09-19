@@ -6,6 +6,8 @@ const H_MIN_HEIGHT = 50;
 const H_SCROLL_DISTANCE = H_MAX_HEIGHT - H_MIN_HEIGHT;
 
 const HeaderComponent = () => {
+ 
+
 
   const scrollOffsetY = useRef(new Animated.Value(0)).current;
   
@@ -35,7 +37,7 @@ const HeaderComponent = () => {
           width: '100%',
           height: headerScrollHeight,
           padding: 10,
-          backgroundColor: "#121212",
+          backgroundColor: "#8257E5",
           alignItems: 'center',
           justifyContent: 'center',
           overflow: 'hidden'
@@ -53,7 +55,6 @@ const HeaderComponent = () => {
 
       </Animated.View>
 
-     
     </SafeAreaView>
   )
 }
@@ -73,4 +74,5 @@ const styles = StyleSheet.create({
     textAlign: 'center',
     color: "#FFF"
   },
+ 
 });
